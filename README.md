@@ -1,2 +1,2 @@
-# vvcafe
-An informative website for V&amp;V Cafe
+# sidestory
+An informative website for Side Story that brings coffee and convenience together. It allows customers to explore our mobile bar services, discover the coffees we offer, and book our mobile bar for special events. Customers can also conveniently order their favorite drinks through the website or by scanning a QR code. Even on ordinary days without events, Side Story makes it easy for customers to order coffee and have it delivered straight to their area.
